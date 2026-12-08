@@ -38,7 +38,7 @@ Interested in software development, databases, algorithms and networking.
 
 ---
 
-## Selected Projects
+## Projects
 
 - **Vcloud** — Collaborative cloud storage application.
 - **Fuel Price Analysis** — Python, PostgreSQL & Grafana.
